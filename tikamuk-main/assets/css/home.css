@@ -1,0 +1,152 @@
+/* .homegallery {
+      display: grid;
+      position: relative;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 5px;
+    } */
+.homegallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 19px;
+}
+
+.homegallery .img-wrapper {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  overflow: hidden;
+}
+
+.homegallery img {
+  /* position: absolute; */
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease-in-out;
+  transform: scale(1);
+  transform-origin: center center;
+}
+
+.homegallery .img-wrapper.zoom-active {
+  animation: zoomEffect 5s cubic-bezier(0.4, 0, 0.1, 1) forwards;
+  z-index: 10;
+  width:300px ;
+  height: 300px;
+}
+
+@keyframes zoomEffect {
+  0% {
+    transform: scale(1);
+  }
+
+  40% {
+    transform: scale(1.2);
+  }
+
+  80% {
+    transform: scale(1.2);
+  }
+
+  100% {
+    transform: scale(1.2);
+  }
+}
+
+
+.img1 {
+  top: 10rem;
+  left: 8.5rem;
+}
+
+.img2 {
+  top: 10rem;
+  right: 22.875rem;
+}
+
+.img3 {
+  top: 9rem;
+  right: 5.625rem;
+}
+
+.img4 {
+  top: 28.5rem;
+  right: 4.5rem;
+}
+
+.img5 {
+  top: 15rem;
+  right: 49.875rem;
+}
+
+.img6 {
+  top: 23.5rem;
+  left: 46.625rem;
+}
+
+.img7 {
+  bottom: 8rem;
+  left: 35rem;
+}
+
+.img8 {
+  bottom: 8rem;
+  left: 35rem;
+}
+
+.img9 {
+  bottom: 3rem;
+  right: 18rem;
+}
+
+.img10 {
+  top: 21rem;
+  left: 19.25rem;
+}
+
+.img11 {
+  bottom: 3rem;
+  left: 8.25rem;
+}
+
+/* .img1 { top: 15%; left: 10%; }
+.img2 { top: 28%; left: 40%; }
+.img3 { top: 18%; right: 15%; }
+.img4 { top: 60%; right: 10%; }
+.img5 { bottom: 20%; left: 5%; }
+.img6 { bottom: 25%; right: 30%; }
+.img7 { top: 45%; left: 55%; }
+.img8 { bottom: 10%; right: 5%; }
+.img9 { top: 70%; left: 35%; }
+.img10 { bottom: 35%; left: 20%; }
+.img11 { top: 50%; right: 40%; } */
+@media (max-width: 768px) {
+  .homegallery .img-wrapper {
+    position: static;
+    width: 75%;
+    height: 75%;
+    overflow: hidden;
+    margin: auto;
+  }
+  .homegallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 19px;
+    padding-top: 20%;
+}
+}
+@media screen and (min-width: 769px) and (max-width:1200px) {
+    .homegallery {
+    padding-top: 20%;
+}
+.img1 { top: 25%; left: 20%; }
+.img2 { top: 28%; left: 40%; }
+.img3 { top: 21%; right: 15%; }
+.img4 { top: 43%; right: 13%; }
+.img5 { bottom: 20%; left: 5%; }
+.img6 { bottom: 25% !important; right: 30% !important; }
+.img7 { top: 45%; left: 55%; }
+.img8 { bottom: 10%; right: 5%; }
+.img9 { top: 70%; left: 35%; }
+.img10 { bottom: 35%; left: 20%; }
+.img11 { top: 75%; right: 40%; }
+}

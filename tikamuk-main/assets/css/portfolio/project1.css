@@ -1,0 +1,168 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #3C3C3C;
+    ;
+    color: #ffffff;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ----- SECTION 1 ----- */
+.section-1 {
+    margin-top: 10px;
+    display: flex;
+    height: 150vh;
+}
+
+.text-content {
+    flex: 0 0 50%;
+    padding: 10vh 4vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-image {
+    flex: 0 0 50%;
+}
+
+.hero-image img {
+    width: 600px;
+}
+
+h1 {
+    font-family: Kanit;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #975420;
+    margin-bottom: 10px;
+
+}
+
+h2 {
+
+    color: #9C531D;
+    font-family: Kanit;
+    font-weight: 300;
+    font-style: Light;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 10px;
+
+}
+
+.meta p {
+    color: #EFEFEF;
+    font-family: Kanit;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 10px;
+}
+
+.description {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.description p {
+    font-family:"Courier Prime", monospace;;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+/* ----- SECTION 2 ----- */
+.section-2 {
+    margin: 20px;
+    display: flex;
+    padding: 1.5vw;
+    gap: 1vw;
+    height: auto;
+    /* Adjust depending on how tall you want it */
+}
+
+.s2-left {
+    flex: 1;
+}
+
+.s2-left img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.s2-right {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 1vw;
+}
+
+.s2-right img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* ----- SECTION 3 ----- */
+
+.Section-3 {
+    margin: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 10px;
+    height: auto;
+}
+
+.Section-3 .text{
+    display: grid;
+    grid-template-columns:  repeat(2, 1fr);
+}
+
+.Section-3 .text p {
+    font-family: "Courier Prime", monospace;;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 8px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.Section-3 .text h3 {
+    font-family: Kanit;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #f0f0f0;
+}
+
